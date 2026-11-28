@@ -1,16 +1,33 @@
-## Hi there 👋
 
-<!--
-**ayush-nirman/ayush-nirman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Ayush Nirman
 
-Here are some ideas to get you started:
+### Product Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build web products, interactive experiences, and AI-powered applications. I enjoy turning ideas into functional digital products through development, design, and experimentation.
+
+---
+
+### What I Work On
+
+- Web Development
+- UI/UX Design
+- AI-Assisted Development
+- 3D Modelling
+
+### Selected Projects
+
+**MindForge**  
+A cognitive development platform focused on interactive challenges and thinking skills.
+
+**FitMore**  
+A fitness application exploring interactive exercise experiences and 3D visualisation.
+
+### Current Focus
+
+- Building practical digital products.
+- Improving my development and product design skills.
+- Exploring creative applications of technology.
+
+---
+
+*Building ideas into experiences.*
